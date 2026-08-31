@@ -1,0 +1,23 @@
+# Project
+
+A web application currently under development using vanilla HTML, CSS, and JavaScript.
+
+## 🚧 Status
+
+**Work in Progress**
+
+This project is still being developed and features may change over time.
+
+## ✨ Features
+
+- Login page
+- Homepage
+- Basic navigation
+- Responsive design
+- Vanilla JavaScript functionality
+
+## 🛠️ Technologies
+
+- HTML5
+- CSS3
+- JavaScript
