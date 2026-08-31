@@ -21,3 +21,4 @@ This project is still being developed and features may change over time.
 - HTML5
 - CSS3
 - JavaScript
+- Django
