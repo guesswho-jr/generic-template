@@ -1,6 +1,6 @@
 # Project
 
-A web application currently under development using vanilla HTML, CSS, and JavaScript.
+A web application currently under development using vanilla HTML, CSS, JavaScript and Django.
 
 ## 🚧 Status
 
