@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Sign up for Mittens!">
+    {% load static %}
+    <link rel="stylesheet" href={% static 'login/signup/style.css' %}>
+    <link rel="stylesheet" href={% static 'fontawesome/css/all.min.css' %}>
+    <style>
+        .error{
+            color: #e74a3b;
+            font-size: 80%;
+        }
+        .success{
+            color: #1cc88a;
+            font-size: 80%;
+        }
+    </style>
+    <title>Sign up</title>
+</head>
+<body>
+
+    <div class="container">
+        <form method="post" action="">
+            {% csrf_token %}
+            <h2 class="header">Sign up</h2>
+            <div class="entry">
+            <div class="small-cnt"><i class="fas fa-envelope"></i></div>
+            <input type="email" name="email" id="email" placeholder="Email" required>
+        </div>
+        <div class="entry">
+            <div class="small-cnt"><i class="fas fa-child"></i></div>
+            <input type="text" class="fname" name="fname" placeholder="Your full name" required maxlength="300">
+        </div>
+        <div class="entry">
+            <div class="small-cnt"><i class="fas fa-user"></i></div>
+            <input type="text" name="username"  id="username" placeholder="Choose a username" required>
+        </div>
+        <div class="msg"></div>
+        <div class="entry">
+            <div class="small-cnt"><i class="fas fa-key pass-icon"></i></div>
+            <input type="password" id="password" name="password" placeholder="Choose a password" class='passwordinput' required>
+        </div>
+        <div class="entry">
+            <div class="small-cnt"><i class="fas fa-question pass-icon"></i></div>
+            <input type="password" id="cpassword" name="cpassword" placeholder="Confirm your password" class='passwordinput' required>
+        </div>
+        <div class="msg-2"></div>
+        <p style="font-size: 80%;padding-top:10px;" ><input type="checkbox" name="checkbox" id="checkbox" required> I agree to <a href="#" style="font-size: 100%;">terms</a>.</p>
+        <div class="msg-3"></div>
+        <input type="submit" class="btn" value="Submit">
+        </form>
+    </div>
+    <script src={% static 'login/signup/jquery.min.js'%}></script>
+    <script src={% static 'login/signup/signup.js' %}></script>
+</body>
+</html>

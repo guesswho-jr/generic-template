@@ -1,0 +1,37 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{% static 'mainpage_style.css' %}">
+    <link rel="shortcut icon" href="{% static 'mitten.svg' %}">
+    <style>
+        h1,h2 {
+            font-family: Segoe UI, sans-serif;
+        }
+    </style>
+    {% if user.is_authenticated %}
+    <title>Home Mittens</title>
+    {% else %}
+    <title>Wrong authentication</title>
+    {% endif %}
+</head>
+<body>
+    {% if user.is_authenticated %}
+    
+    {% else %}
+    <script>
+        window.location.href="/accounts/";
+    </script>
+    {% endif %}
+
+<script src="{% static 'mainpage_script.js' %}"></script>
+<script src="{% static 'js/anime.min.js' %}"></script>
+<script src="{% static 'jquery.min.js' %}"></script>
+<script>
+    
+</script>
+</body>
+</html>

@@ -1,0 +1,29 @@
+{% autoescape off %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body{
+            background-color: #3300ff;
+        }
+        a{
+            padding: 5px 20px;
+            border: 1px solid #fff;
+            background: none;
+            outline: none;
+        }
+</head>
+<body>
+<h2>Hello,</h1><br>
+<h3>We recieved a password reset request from this email. Click on the link to reset your password. The link expires in 24 hours.</h3>
+<a href="{{ protocol }}://{{ domain }}{% url 'password_reset_confirm' token=token%}">Click here to reset your email</a>
+<strong>This link can just be used once and it expires. Visit this link immediately after recieving this email.</strong>
+<br>
+Sincerly,<br>
+Template.
+</body>
+</html>
+{% endautoescape %}

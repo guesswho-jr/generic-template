@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    {% load static %}
+    <link rel="stylesheet" href={% static 'bootstrap.min.css' %}>
+    <link rel="stylesheet" href={% static 'fontawesome/css/all.min.css' %}>
+    <style>
+        body{
+            color: #000;
+        }
+        .fa-lock{
+            font-size: 20px;
+            position: absolute;
+            transform: translate(-50%,-50%);
+            top: 50%;
+
+            left: 50%;
+        }
+        .big{
+            font-size: 100px;
+        }
+        @keyframes anim {
+            0%{background-color: transparent;}
+            20%{background-color: transparent;color: #e74a3b;font-size:30px;}
+            40%{background-color: transparent;color: #000;font-size:50px;}
+            75%{color: #e74a3b;font-size: 75px;}
+            100%{color: #000;font-size: 100px;}
+        }
+
+        @keyframes fade-in{
+            from{
+                opacity: 0;
+            }
+            to{
+                opacity: 1;
+            }
+        }
+        .fb{
+            opacity: 0;
+            animation: fade-in ease forwards;
+        }
+    </style>
+    <title>Forbidden- Template</title>
+</head>
+<body>
+    <i class="fa fa-lock" id="lock"></i>
+<h5>Sorry, you are not allowed here</h5>
+    <script src="{% static 'login/forbidden.js' %}"></script>
+</body>
+</html>
